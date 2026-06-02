@@ -3,9 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Media</title>
+    <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-    
+    <div class="container">
+
+        <div class="dashboard">
+            <div class="notas">
+                <h1><strong>Dashboard de Notas</strong></h1>
+
+                <label for="">Nota do 1º trimestre</label><br>
+                <input type="text" id="notau"> <br><br>
+
+                <label for="">Nota do 2º trimestre</label><br>
+                <input type="text" id="notad"> <br><br>
+
+                <label for="">Nota do 3º trimestre</label><br>
+                <input type="text" id="notat"> <br><br>
+
+                <button type="button" onclick="calcular()">calcular media</button> <br><br>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
 </body>
 </html>
